@@ -3,15 +3,9 @@
   &-1
     animation: float1 2.8s ease-in-out infinite alternate
     position: absolute
-    top: 68%
-    left: -10%
-    width: 20%
-  &-2
-    animation: float1 2.5s ease-in-out infinite alternate
-    position: absolute
     top: 30%
-    right: 10%
-    width: 20%
+    left: 10%
+    width: 92px
 
 
 @keyframes float1
@@ -35,13 +29,14 @@ figcaption, table caption
   font-weight: normal
 
 .banner-principal__row .banner-principal__img
-  width: 500px !important
-  @media screen and (max-width: $bp-max-xl)
-    width: 400px !important
+  width: 400px !important
+  padding: 25px !important
+  @media screen and (min-width: $bp-max-lg)
+    width: 450px !important
 
 .banner-interno__fondo
   background-image: url("../assets/curso/banner_interno.png") !important
-  background-color: $color-primario !important
+  background-color: $color-primario-p10 !important
 .banner-principal .tarjeta
   @media screen and (max-width: $bp-max-md)
     background-image: url("../assets/curso/portada/fondo-banner-principal-sm.png") !important
@@ -54,56 +49,201 @@ figcaption, table caption
 /**************************************************************/
 /***CUSTOM STYLES***/
 /**************************************************************/
-.p-full-width
-  padding: 3rem 3.5rem!important;
-.bg-full-width
-  background-size: cover
+
+.banner-text
+  position: relative
+  border-radius: 10px
+  padding: 20px
+  margin-top: -30px
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.98) 0%, rgba(240, 252, 254, 1) 100%)
+  @media screen and (min-width: $bp-min-md)
+    padding: 20px 30px
+    margin-top: -80px 
+
+.bg-img-azul
+  background-image: url("../assets/curso/common/bg-img-azul.png") 
+  background-size: cover 
+  background-position: center 
+  background-repeat: no-repeat 
+.bg-img-contenido
+  background-image: url("../assets/curso/common/bg-img-contenido.png") 
+  background-size: cover 
+  background-position: center 
   background-repeat: no-repeat
-  background-position: bottom
-  margin-inline: -3.3rem
-.bg-fondo
-  &-1
-    //background-image: url(../assets/curso/bg/3.svg)
-.bg-color
-  &-1
-    background-color: $color-primario
+.bg-img-primario
+  background-image: url("../assets/curso/common/bg-img-primario.png") 
+  background-size: cover 
+  background-position: center 
+  background-repeat: no-repeat
 
+.bg-secundario
+  background-color: $color-secundario
+.bg-secundario-s5
+  background-color: $color-secundario-s5
+.bg-grad-primario
+  background: linear-gradient(90deg, rgba(243, 244, 250, 0.98) 0%, rgba(225, 227, 242, 1) 100%)
+.bg-contenido
+  background-color: $color-acento-contenido
+.bg-botones
+  background-color: $color-acento-botones
+.bg-terciario
+  background-color: $color-terciario
 
+.fullwidth-bg
+  display: none
+  @media screen and (min-width: $bp-min-xl)
+    display: block
+  position: relative
+  z-index: 0
+  &--1::after
+    top: 50px
+    left: -55px
+    position: absolute
+    content: url('../assets/curso/common/bg-1.svg')
+  &--2::after
+    top: 0px
+    left: -55px
+    position: absolute
+    content: url('../assets/curso/common/bg-2.svg')
 
+.z-2
+  z-index: 2
+  position: relative
 
+.imgw-314
+  width: 314px
+  margin: 0 auto
+.imgw-135
+  width: 135px
+  margin: 0 auto
+.imgw-125
+  width: 125px
+  margin: 0 auto
+.imgw-56
+  width: 56px
+  margin: 0 auto
 
+.position-custom
+  position: absolute
+  top: -80px
+  left: 0
+  &--video
+    top: -50px
 
+.crd_hover_txt
+  position: relative  
+  padding: 0 !important
+  overflow: hidden !important  
+  &:hover    
+    .crd_hover_txt--body
+      transition: all 0.5s cubic-bezier(0.42, 0, 0.58, 1) 
+      transform: translateY(0)
+      background-color: $color-acento-contenido
+      h4
+        color: $color-sistema-texto
+  .crd_hover_txt--body
+    position: absolute
+    padding: 1.5rem
+    bottom: 0    
+    transition: all 0.5s cubic-bezier(0.42, 0, 0.58, 1)
+    transform: translateY(calc( 100% - 3.28rem ))
+    background-color: $color-acento-contenido
+    font-size: 1em
 
-/**************************************************************/
-/*Media Queries*/  
-/**************************************************************/
+.acordion
+  .acordion__activo
+    background-color: $color-secundario-s10
 
-//// DESKTOP SMALL 1400--------------------------------------
-@media screen and (max-width: $bp-min-xxl)
-  .mb-cus
-    margin-bottom: 2em  !important 
+  .acordion__accion__btn--b
+    background-color: $color-acento-botones
+    border-color: $color-acento-botones
 
-//// TABLET 992--------------------------------------
-@media screen and (max-width: $bp-max-md)
-  .mb-cus
-    margin-bottom: 2em  !important  
-  .col-lg-7.col-xxl-5.ps-4.ps-sm-5.py-4.py-sm-5.banner-principal__info
-    width: 90% !important
+.accesibilidad
+  z-index: 3
 
-  
- 
-  
-//// TABLET MINI 768--------------------------------------
-@media screen and (max-width: $bp-min-md)
-  .mb-cus
-    margin-bottom: 2em  !important  
+.bg-audio
+  background: url('../assets/curso/common/bg-audio.png')
+  background-size: cover
+  background-position: center
+  background-repeat: no-repeat
 
-  
+.tarjeta-audio
+  background-color: $white
+  &__texto
+    color: $color-sistema-texto !important
+    font-style: normal !important
 
-//// MOBILE 576--------------------------------------
-@media screen and (max-width: $bp-min-sm)
-  .mb-cus
-    margin-bottom: 2em  !important
+  .tarjeta-audio__input input[type=range]
+    background-color: $color-acento-contenido !important
 
-  
- 
+  .audio__btn
+    background-color: $color-acento-botones !important
+
+  &__tiempo
+    color: $color-sistema-texto !important
+
+.tabs-a
+  @media screen and (min-width: $bp-min-lg)
+    .col-lg-4.col-xl-3
+      width: 40% !important
+    .col-lg-8.col-xl-9
+      width: 60% !important
+
+.tabs-a__tab.tabs-a__tab__selected
+  background-color: $color-acento-botones
+
+.linea-tiempo-d
+  &__item__content
+    background-color: $color-acento-contenido-a5
+    padding: .5rem
+  &__item--selected
+    .linea-tiempo-d__item__content
+      background-color: $color-acento-contenido-a10
+    .linea-tiempo-d__item__number
+      color: $color-sistema-texto !important
+  &__item__number
+    background-color: $color-acento-contenido-a5
+
+.titulo-con-imagen
+  display: flex
+  align-items: center
+  position: relative
+.titulo-con-imagen__fondo
+  background: linear-gradient(90deg, rgba(225, 227, 242, 0.98) 0%, rgba(196, 243, 251, 1) 100%);
+  border-radius: 20px
+  padding: 10px 20px
+  display: inline-flex
+  align-items: center
+.titulo-con-imagen__imagen
+  position: absolute
+  left: -10px
+  width: 45px
+.titulo-con-imagen__texto
+  margin: 0
+  padding-left: 55px
+
+.slyder-f
+  align-items: center
+  border-radius: 20px
+
+  &__slyde
+    padding: 10px !important
+
+  .slyder-f__main
+    width: 70%
+
+    @media (min-width: 769px)
+      width: 80%
+
+.slyder-f__btn
+  height: 46px
+  width: 46px
+  max-width: 46px
+  background-color: $color-acento-botones
+  border-radius: 50%
+  padding: 0 !important
+  margin: 0 auto
+  .fa-chevron-left
+    font-size: 18px
+  .fa-chevron-right
+    font-size: 18px

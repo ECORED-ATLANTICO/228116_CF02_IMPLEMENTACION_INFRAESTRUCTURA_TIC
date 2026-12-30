@@ -19,10 +19,10 @@ export default {
   },
   data: () => ({
     cuestionario: {
-      tema: 'Microcontroladores y sensores',
+      tema: 'Implementación de TI y centro de datos.',
       titulo: 'Cuestionario',
       introduccion:
-        '<b> Objetivo:</b> evaluar la comprensión y el uso adecuado de las herramientas básicas en la ventana <em>Board</em> del <em>software</em> EAGLE.',
+        '<b> Objetivo:</b> verificar tu comprensión de la infraestructura tecnológica, los centros de datos, el mantenimiento, las redes convergentes y la informática forense.',
       barajarPreguntas: true,
       titulo_aprobado: '¡BUEN TRABAJO!',
       titulo_reprobado: 'VUELVA A INTENTARLO',
@@ -30,477 +30,668 @@ export default {
         {
           id: 1,
           texto:
-            '¿Cuál es la función principal de la herramienta <em>Layer</em> en la ventana <em>Board</em>?',
+            '¿Qué propósito cumple el esquema organizativo de la infraestructura de TI?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto: 'Eliminar los controles de operación.',
               esCorrecta: false,
             },
             {
               id: 'b',
               texto:
-                'Seleccionar y editar capas que identifican márgenes, pistas y componentes.',
+                'Articular recursos, responsabilidades y procesos técnicos.',
               esCorrecta: true,
             },
             {
               id: 'c',
-              texto: 'Ajustar automáticamente las pistas de cada componente.',
+              texto: 'Separar los equipos de los servicios que soportan.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Modificar el tamaño de los componentes.',
+              texto: 'Sustituir los procedimientos por inventarios.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto:
+            '¡Has acertado! Reconoces que la organización facilita la coordinación de recursos y actividades.',
           mensaje_incorrecto:
-            'Lo sentimos, su respuesta no es la correcta. <em>Board</em> del <em>software</em> EAGLE.',
+            'Tu respuesta no es correcta. Revisa el tema correspondiente y vuelve a intentarlo.',
         },
         {
           id: 2,
           texto:
-            '¿Qué herramienta permite agregar texto en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen1.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: '<em>Auto</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: '<em>Text</em>',
-              esCorrecta: true,
-            },
-            {
-              id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 3,
-          texto: '¿Para qué sirve la herramienta <em>Show</em> en EAGLE?',
-          imagen: '@/assets/actividad/imagen1.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Para borrar conexiones.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto:
-                'Para cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'Para agregar nuevas capas.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Para resaltar conexiones de pines.',
-              esCorrecta: true,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 4,
-          texto:
-            '¿Qué botón se utiliza para cambiar entre las ventanas <em>Schematic</em> y <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen1.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: '<em>Text</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: '<em>Board</em>',
-              esCorrecta: true,
-            },
-            {
-              id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 5,
-          texto: '¿Qué permite hacer la herramienta <em>Route</em>?',
+            '¿Cuál dispositivo pertenece a la infraestructura física y de soporte?',
           imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto:
-                'Enrutar manualmente las pistas que no se ajustaron automáticamente.',
-              esCorrecta: true,
+              texto: 'Enrutador.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Resaltar las conexiones de los pines.',
+              texto: 'Servidor físico.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Crear una nueva capa en el diseño.',
+              texto: 'Conmutador.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto:
-                'Cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+              texto: 'Sistema de alimentación ininterrumpida (UPS).',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            '¡Has acertado! Identificas la UPS como parte del soporte eléctrico.',
+          mensaje_incorrecto:
+            'Tu respuesta no es correcta. Revisa el tema correspondiente y vuelve a intentarlo.',
+        },
+        {
+          id: 3,
+          texto: '¿Cuál es la función principal de una red de datos?',
+          imagen: '@/assets/actividad/imagen3.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Intercambiar información entre dispositivos conectados.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'Regular la temperatura de los servidores.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Proporcionar energía de contingencia.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Almacenar repuestos de equipos.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Has acertado! Comprendes que la red facilita la comunicación entre dispositivos.',
+          mensaje_incorrecto:
+            'Tu respuesta no es correcta. Revisa el tema correspondiente y vuelve a intentarlo.',
+        },
+        {
+          id: 4,
+          texto: '¿Cuántas capas comprende el modelo de referencia OSI?',
+          imagen: '@/assets/actividad/imagen4.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Cuatro.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Cinco.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Siete.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Seis.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Has acertado! Reconoces la estructura de siete capas del modelo OSI.',
+          mensaje_incorrecto:
+            'Tu respuesta no es correcta. Revisa el tema correspondiente y vuelve a intentarlo.',
+        },
+        {
+          id: 5,
+          texto:
+            '¿Qué capa del modelo OSI se relaciona con las características físicas de los medios de transmisión?',
+          imagen: '@/assets/actividad/imagen5.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Sesión.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Física.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Presentación.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Aplicación.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Has acertado! Identificas la capa física como la asociada a los medios de transmisión.',
+          mensaje_incorrecto:
+            'Tu respuesta no es correcta. Revisa el tema correspondiente y vuelve a intentarlo.',
         },
         {
           id: 6,
           texto:
-            '¿Qué función tiene la herramienta <em>Auto</em> en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+            '¿Qué actividad corresponde a la función principal de un centro de datos?',
+          imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Borrar componentes.',
+              texto: 'Fabricar dispositivos electrónicos.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Ajustar automáticamente las pistas en cada componente.',
-              esCorrecta: true,
+              texto: 'Distribuir exclusivamente energía eléctrica.',
+              esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Crear nuevas conexiones de pines.',
-              esCorrecta: false,
+              texto:
+                'Procesar, almacenar y transmitir información para prestar servicios.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'Seleccionar y editar capas.',
+              texto: 'Administrar únicamente el mobiliario.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Has acertado! Reconoces que el centro de datos soporta servicios tecnológicos.',
+          mensaje_incorrecto:
+            'Tu respuesta no es correcta. Revisa el tema correspondiente y vuelve a intentarlo.',
         },
         {
           id: 7,
           texto:
-            '¿Cuál es una recomendación al ubicar los componentes en la ventana <em>Board</em>?',
+            '¿Qué variables deben supervisarse para conservar las condiciones ambientales del centro de datos?',
           imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Colocar los componentes en un solo bloque.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Agrupar los componentes en bloques funcionales.',
+              texto: 'Temperatura y humedad.',
               esCorrecta: true,
             },
             {
+              id: 'b',
+              texto: 'Cantidad de usuarios y licencias.',
+              esCorrecta: false,
+            },
+            {
               id: 'c',
-              texto: 'Alinear todos los terminales a la derecha.',
+              texto: 'Direcciones IP y nombres de dominio.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Colocar los terminales lo más alejados posible.',
+              texto: 'Número de solicitudes y tiempos de atención.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Has acertado! Identificas variables ambientales relevantes para la operación.',
+          mensaje_incorrecto:
+            'Tu respuesta no es correcta. Revisa el tema correspondiente y vuelve a intentarlo.',
         },
         {
           id: 8,
           texto:
-            '¿Cuál de las siguientes capas se utiliza para añadir texto en el diseño?',
-          imagen: '@/assets/actividad/imagen2.png',
+            '¿Qué medida facilita recuperar información después de una falla?',
+          imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto: 'Aumentar el número de terminales IP.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: 'Cambiar la ubicación de los gabinetes.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto: 'Actualizar el inventario de mobiliario.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
-              esCorrecta: false,
+              texto: 'Realizar copias de seguridad internas y externas.',
+              esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Has acertado! Comprendes la importancia del respaldo para recuperar información.',
+          mensaje_incorrecto:
+            'Tu respuesta no es correcta. Revisa el tema correspondiente y vuelve a intentarlo.',
         },
         {
           id: 9,
           texto:
-            'La herramienta <em>Text</em> en la ventana <em>Board</em> solo permite cambiar el color de las capas.',
-          imagen: '@/assets/actividad/imagen3.png',
+            'Un técnico inspecciona equipos periódicamente según un cronograma. ¿Qué mantenimiento realiza?',
+          imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Correctivo.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Preventivo.',
               esCorrecta: true,
             },
+            {
+              id: 'c',
+              texto: 'Predictivo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'De emergencia.',
+              esCorrecta: false,
+            },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Has acertado! Distingues el mantenimiento preventivo por su programación periódica.',
+          mensaje_incorrecto:
+            'Tu respuesta no es correcta. Revisa el tema correspondiente y vuelve a intentarlo.',
         },
         {
           id: 10,
           texto:
-            'La herramienta <em>Layer</em> permite seleccionar y editar capas para definir márgenes, pistas y componentes.',
-          imagen: '@/assets/actividad/imagen3.png',
+            'Un servidor presenta una avería y requiere reparación. ¿Qué mantenimiento corresponde?',
+          imagen: '@/assets/actividad/imagen5.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Correctivo.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Preventivo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Predictivo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'De inspección programada.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Has acertado! Identificas el mantenimiento correctivo como respuesta a una falla existente.',
+          mensaje_incorrecto:
+            'Tu respuesta no es correcta. Revisa el tema correspondiente y vuelve a intentarlo.',
         },
         {
           id: 11,
           texto:
-            'El botón "<em>BOARD</em>" en EAGLE solo sirve para borrar componentes en el diseño.',
-          imagen: '@/assets/actividad/imagen3.png',
+            '¿Qué tipo de mantenimiento utiliza el seguimiento de variables para anticipar anomalías?',
+          imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Correctivo.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'De emergencia.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Preventivo basado únicamente en fechas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Predictivo.',
               esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Has acertado! Reconoces que el mantenimiento predictivo busca anticipar fallas.',
+          mensaje_incorrecto:
+            'Tu respuesta no es correcta. Revisa el tema correspondiente y vuelve a intentarlo.',
         },
         {
           id: 12,
           texto:
-            'La herramienta <em>Show</em> permite resaltar conexiones para facilitar la identificación de redes.',
+            '¿Qué marco de buenas prácticas orienta la gestión de servicios de TI?',
+          imagen: '@/assets/actividad/imagen2.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'OSI.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'MPLS.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'ITIL.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'VoIP.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Has acertado! Reconoces el aporte de ITIL a la gestión de servicios tecnológicos.',
+          mensaje_incorrecto:
+            'Tu respuesta no es correcta. Revisa el tema correspondiente y vuelve a intentarlo.',
+        },
+        {
+          id: 13,
+          texto: '¿Qué se debe considerar al priorizar un ticket de servicio?',
           imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
+              texto: 'Solo la antigüedad del equipo.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 13,
-          texto:
-            'La función <em>Auto</em> se utiliza para enrutado automático en la ventana <em>Board</em>.',
-          imagen: '@/assets/actividad/imagen4.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
+              texto: 'Criticidad, impacto, urgencia y tiempos de respuesta.',
               esCorrecta: true,
             },
             {
-              id: 'b',
-              texto: 'Falso',
+              id: 'c',
+              texto: 'Únicamente el orden de llegada.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'La marca del dispositivo afectado.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Has acertado! Identificas los criterios que orientan la prioridad de atención.',
+          mensaje_incorrecto:
+            'Tu respuesta no es correcta. Revisa el tema correspondiente y vuelve a intentarlo.',
         },
         {
           id: 14,
           texto:
-            'La herramienta <em>Route</em> en la ventana <em>Board</em> ajusta automáticamente todas las pistas del diseño.',
+            'Después de reparar un equipo, ¿qué etapa permite comprobar la efectividad de la intervención?',
           imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
+              texto: 'Verificación del servicio.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
+              texto: 'Registro de la solicitud.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Recepción y clasificación.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Asignación del responsable.',
+              esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Has acertado! Comprendes que debes validar el funcionamiento antes del cierre.',
+          mensaje_incorrecto:
+            'Tu respuesta no es correcta. Revisa el tema correspondiente y vuelve a intentarlo.',
         },
         {
           id: 15,
           texto:
-            'Es recomendable organizar los componentes en bloques funcionales como transformación y filtrado en la ventana <em>Board</em>.',
+            '¿Para qué se aplican normas y estándares en los centros de datos?',
+          imagen: '@/assets/actividad/imagen5.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Eliminar los registros de mantenimiento.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Reemplazar los sistemas de protección.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Evitar la supervisión de los servicios.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Orientar el diseño, operación y mantenimiento seguros y confiables.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            '¡Has acertado! Reconoces que los criterios técnicos favorecen la seguridad y continuidad.',
+          mensaje_incorrecto:
+            'Tu respuesta no es correcta. Revisa el tema correspondiente y vuelve a intentarlo.',
+        },
+        {
+          id: 16,
+          texto: '¿Qué caracteriza a una red convergente?',
+          imagen: '@/assets/actividad/imagen1.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Utiliza una red exclusiva para cada servicio.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Transporta únicamente llamadas analógicas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Integra voz, datos y video en una misma infraestructura.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Excluye el tráfico multimedia.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Has acertado! Identificas la integración de servicios como característica de la convergencia.',
+          mensaje_incorrecto:
+            'Tu respuesta no es correcta. Revisa el tema correspondiente y vuelve a intentarlo.',
+        },
+        {
+          id: 17,
+          texto:
+            'Durante una llamada IP, algunos paquetes enviados nunca llegan al receptor. ¿Qué fenómeno ocurre?',
+          imagen: '@/assets/actividad/imagen2.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Retardo de propagación.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Pérdida de paquetes.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Variación del retardo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Compresión de datos.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Has acertado! Distingues la pérdida de paquetes de otros problemas de transmisión.',
+          mensaje_incorrecto:
+            'Tu respuesta no es correcta. Revisa el tema correspondiente y vuelve a intentarlo.',
+        },
+        {
+          id: 18,
+          texto:
+            'Si los paquetes llegan al receptor con intervalos irregulares, ¿qué fenómeno se presenta?',
+          imagen: '@/assets/actividad/imagen3.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Variación en el retardo (jitter).',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'Pérdida total de paquetes.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Retardo constante.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Aumento del ancho de banda.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Has acertado! Reconoces el jitter como variación en los tiempos de llegada.',
+          mensaje_incorrecto:
+            'Tu respuesta no es correcta. Revisa el tema correspondiente y vuelve a intentarlo.',
+        },
+        {
+          id: 19,
+          texto:
+            '¿Qué mecanismo ayuda a priorizar el tráfico de voz frente a otros servicios de red?',
           imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
+              texto: 'Copia de seguridad.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Control de acceso físico.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Inventario de activos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Calidad de servicio (QoS).',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            '¡Has acertado! Comprendes que la QoS permite gestionar y priorizar el tráfico.',
+          mensaje_incorrecto:
+            'Tu respuesta no es correcta. Revisa el tema correspondiente y vuelve a intentarlo.',
+        },
+        {
+          id: 20,
+          texto:
+            '¿Cuál es la finalidad de la informática forense ante un incidente de seguridad?',
+          imagen: '@/assets/actividad/imagen5.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Eliminar los registros asociados al incidente.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Aumentar la capacidad eléctrica del centro de datos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Recopilar, analizar y presentar información como evidencia digital.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Sustituir la investigación por una suposición.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Has acertado! Reconoces la finalidad probatoria de la recopilación y análisis de evidencias digitales.',
+          mensaje_incorrecto:
+            'Tu respuesta no es correcta. Revisa el tema correspondiente y vuelve a intentarlo.',
         },
       ],
-      mensaje_final_aprobado: '¡Excelente! Ha superado la actividad.',
+      mensaje_final_aprobado:
+        '¡Excelente! Has demostrado que comprendes los fundamentos de la infraestructura de TI, los centros de datos, el mantenimiento, las redes convergentes y la informática forense. Continúa aplicando estos conocimientos.',
       mensaje_final_reprobado:
-        'Le recomendamos volver a revisar el componente formativo e intentar nuevamente la actividad didáctica.',
-    },
-    parrafo: {
-      tema: 'Comprendiendo el diseño de presupuestos y estrategias de ahorro',
-      titulo: 'Completar frases',
-      introduccion:
-        '<b> Objetivo:</b> identificar conceptos clave relacionados con el presupuesto personal, la cultura del ahorro y la planificación financiera.',
-      instruccion:
-        'Complete correctamente los enunciados con la palabra que falta según los contenidos estudiados en el componente formativo.',
-      imagen: '@/assets/actividad/imagen1.png',
-      barajarPreguntas: true,
-      textos: [
-        {
-          id: 1,
-          texto:
-            'El [respuesta] personal es una herramienta que permite proyectar ingresos y egresos para mantener la estabilidad económica.',
-          respuesta: 'presupuesto',
-        },
-        {
-          id: 2,
-          texto:
-            'La constancia en el cumplimiento del presupuesto refleja un alto nivel de [respuesta] financiera.',
-          respuesta: 'disciplina',
-        },
-        {
-          id: 3,
-          texto:
-            'Ahorrar no es lo que sobra, sino lo que se [respuesta] guardar antes de gastar.',
-          respuesta: 'planifica',
-        },
-        {
-          id: 4,
-          texto:
-            'Un gasto innecesario que puede eliminarse sin afectar la calidad de vida básica se denomina gasto [respuesta].',
-          respuesta: 'discrecional',
-        },
-        {
-          id: 5,
-          texto:
-            'La cultura del ahorro promueve el uso responsable de los [respuesta] disponibles.',
-          respuesta: 'recursos',
-        },
-        {
-          id: 6,
-          texto:
-            'El estado de [respuesta] personales permite analizar la relación entre ingresos y egresos en un periodo determinado.',
-          respuesta: 'resultados',
-        },
-        {
-          id: 7,
-          texto:
-            'Cuando los ingresos son mayores que los egresos se generan una [respuesta] que puede destinarse al ahorro.',
-          respuesta: 'utilidad',
-        },
-        {
-          id: 8,
-          texto:
-            'Uno de los beneficios de ejecutar un presupuesto es la reducción del [respuesta] financiero.',
-          respuesta: 'estrés',
-        },
-        {
-          id: 9,
-          texto:
-            'Evitar gastos impulsivos y mantener límites presupuestales refleja [respuesta] financiera.',
-          respuesta: 'disciplina',
-        },
-        {
-          id: 10,
-          texto:
-            'Contar con un fondo de [respuesta] permite enfrentar gastos inesperados sin afectar el presupuesto.',
-          respuesta: 'emergencia',
-        },
-      ],
+        'Revisa los temas del componente formativo, identifica tus oportunidades de mejora y vuelve a realizar la actividad.',
     },
   }),
 }
